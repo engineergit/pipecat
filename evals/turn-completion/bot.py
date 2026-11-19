@@ -220,4 +220,6 @@ async def bot(runner_args: RunnerArguments):
 if __name__ == "__main__":
     from pipecat.runner.run import main
 
+import utils.transport
+import utils.session
     main()
